@@ -1,0 +1,54 @@
+[2026-06-14T04:30:45.711+0000] {processor.py:157} INFO - Started process (PID=66) to work on /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:30:45.713+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/elt_pipeline.py for tasks to queue
+[2026-06-14T04:30:45.714+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:45.714+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:30:46.788+0000] {processor.py:839} INFO - DAG(s) dict_keys(['elt_ecommerce_pipeline']) retrieved from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:30:46.868+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:46.868+0000] {manager.py:499} INFO - Created Permission View: %s
+[2026-06-14T04:30:46.879+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:46.878+0000] {manager.py:499} INFO - Created Permission View: %s
+[2026-06-14T04:30:46.887+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:46.887+0000] {manager.py:499} INFO - Created Permission View: %s
+[2026-06-14T04:30:46.889+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:46.888+0000] {security.py:708} INFO - Not syncing DAG-level permissions for DAG 'DAG:elt_ecommerce_pipeline' as access control is unset.
+[2026-06-14T04:30:46.890+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:46.889+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-06-14T04:30:46.898+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:46.897+0000] {dag.py:2937} INFO - Creating ORM DAG for elt_ecommerce_pipeline
+[2026-06-14T04:30:46.904+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:30:46.903+0000] {dag.py:3696} INFO - Setting next_dagrun for elt_ecommerce_pipeline to 2026-06-13T04:30:46.903753+00:00, run_after=2026-06-14T04:30:46.903753+00:00
+[2026-06-14T04:30:46.923+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/elt_pipeline.py took 1.216 seconds
+[2026-06-14T04:31:17.870+0000] {processor.py:157} INFO - Started process (PID=87) to work on /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:31:17.872+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/elt_pipeline.py for tasks to queue
+[2026-06-14T04:31:17.873+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:31:17.873+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:31:18.309+0000] {processor.py:839} INFO - DAG(s) dict_keys(['elt_ecommerce_pipeline']) retrieved from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:31:18.324+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:31:18.324+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-06-14T04:31:18.339+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:31:18.339+0000] {dag.py:3696} INFO - Setting next_dagrun for elt_ecommerce_pipeline to 2026-06-13T04:31:18.339357+00:00, run_after=2026-06-14T04:31:18.339357+00:00
+[2026-06-14T04:31:18.356+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/elt_pipeline.py took 0.489 seconds
+[2026-06-14T04:31:49.105+0000] {processor.py:157} INFO - Started process (PID=89) to work on /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:31:49.107+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/elt_pipeline.py for tasks to queue
+[2026-06-14T04:31:49.108+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:31:49.108+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:31:49.511+0000] {processor.py:839} INFO - DAG(s) dict_keys(['elt_ecommerce_pipeline']) retrieved from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:31:49.525+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:31:49.525+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-06-14T04:31:49.538+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:31:49.537+0000] {dag.py:3696} INFO - Setting next_dagrun for elt_ecommerce_pipeline to 2026-06-13T04:31:49.537709+00:00, run_after=2026-06-14T04:31:49.537709+00:00
+[2026-06-14T04:31:49.556+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/elt_pipeline.py took 0.454 seconds
+[2026-06-14T04:32:20.339+0000] {processor.py:157} INFO - Started process (PID=92) to work on /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:32:20.341+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/elt_pipeline.py for tasks to queue
+[2026-06-14T04:32:20.343+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:32:20.342+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:32:20.751+0000] {processor.py:839} INFO - DAG(s) dict_keys(['elt_ecommerce_pipeline']) retrieved from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:32:20.765+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:32:20.765+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-06-14T04:32:20.779+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:32:20.778+0000] {dag.py:3696} INFO - Setting next_dagrun for elt_ecommerce_pipeline to 2026-06-13T04:32:20.778771+00:00, run_after=2026-06-14T04:32:20.778771+00:00
+[2026-06-14T04:32:20.799+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/elt_pipeline.py took 0.463 seconds
+[2026-06-14T04:32:51.491+0000] {processor.py:157} INFO - Started process (PID=94) to work on /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:32:51.492+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/elt_pipeline.py for tasks to queue
+[2026-06-14T04:32:51.494+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:32:51.493+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:32:51.898+0000] {processor.py:839} INFO - DAG(s) dict_keys(['elt_ecommerce_pipeline']) retrieved from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:32:51.911+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:32:51.911+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-06-14T04:32:51.923+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:32:51.923+0000] {dag.py:3696} INFO - Setting next_dagrun for elt_ecommerce_pipeline to 2026-06-13T04:32:51.922977+00:00, run_after=2026-06-14T04:32:51.922977+00:00
+[2026-06-14T04:32:51.941+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/elt_pipeline.py took 0.453 seconds
+[2026-06-14T04:33:22.214+0000] {processor.py:157} INFO - Started process (PID=96) to work on /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:33:22.216+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/elt_pipeline.py for tasks to queue
+[2026-06-14T04:33:22.218+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:33:22.217+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:33:22.616+0000] {processor.py:839} INFO - DAG(s) dict_keys(['elt_ecommerce_pipeline']) retrieved from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:33:22.630+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:33:22.629+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-06-14T04:33:22.643+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:33:22.642+0000] {dag.py:3696} INFO - Setting next_dagrun for elt_ecommerce_pipeline to 2026-06-13T04:33:22.642719+00:00, run_after=2026-06-14T04:33:22.642719+00:00
+[2026-06-14T04:33:22.663+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/elt_pipeline.py took 0.453 seconds
+[2026-06-14T04:33:52.934+0000] {processor.py:157} INFO - Started process (PID=98) to work on /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:33:52.935+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/elt_pipeline.py for tasks to queue
+[2026-06-14T04:33:52.936+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:33:52.936+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:33:53.318+0000] {processor.py:839} INFO - DAG(s) dict_keys(['elt_ecommerce_pipeline']) retrieved from /opt/airflow/dags/elt_pipeline.py
+[2026-06-14T04:33:53.330+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:33:53.330+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-06-14T04:33:53.343+0000] {logging_mixin.py:151} INFO - [2026-06-14T04:33:53.343+0000] {dag.py:3696} INFO - Setting next_dagrun for elt_ecommerce_pipeline to 2026-06-13T04:33:53.343468+00:00, run_after=2026-06-14T04:33:53.343468+00:00
+[2026-06-14T04:33:53.360+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/elt_pipeline.py took 0.429 seconds
