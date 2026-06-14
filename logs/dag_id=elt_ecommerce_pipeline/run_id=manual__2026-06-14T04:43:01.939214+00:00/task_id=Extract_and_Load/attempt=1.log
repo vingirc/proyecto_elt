@@ -1,0 +1,17 @@
+[2026-06-14T04:43:04.358+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: elt_ecommerce_pipeline.Extract_and_Load manual__2026-06-14T04:43:01.939214+00:00 [queued]>
+[2026-06-14T04:43:04.362+0000] {taskinstance.py:1157} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: elt_ecommerce_pipeline.Extract_and_Load manual__2026-06-14T04:43:01.939214+00:00 [queued]>
+[2026-06-14T04:43:04.363+0000] {taskinstance.py:1359} INFO - Starting attempt 1 of 2
+[2026-06-14T04:43:04.439+0000] {taskinstance.py:1380} INFO - Executing <Task(PythonOperator): Extract_and_Load> on 2026-06-14 04:43:01.939214+00:00
+[2026-06-14T04:43:04.445+0000] {standard_task_runner.py:57} INFO - Started process 203 to run task
+[2026-06-14T04:43:04.449+0000] {standard_task_runner.py:84} INFO - Running: ['airflow', 'tasks', 'run', 'elt_ecommerce_pipeline', 'Extract_and_Load', 'manual__2026-06-14T04:43:01.939214+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/elt_pipeline.py', '--cfg-path', '/tmp/tmpva964mkk']
+[2026-06-14T04:43:04.451+0000] {standard_task_runner.py:85} INFO - Job 7: Subtask Extract_and_Load
+[2026-06-14T04:43:04.493+0000] {task_command.py:415} INFO - Running <TaskInstance: elt_ecommerce_pipeline.Extract_and_Load manual__2026-06-14T04:43:01.939214+00:00 [running]> on host a7332063dde0
+[2026-06-14T04:43:04.729+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='uteq_student' AIRFLOW_CTX_DAG_ID='elt_ecommerce_pipeline' AIRFLOW_CTX_TASK_ID='Extract_and_Load' AIRFLOW_CTX_EXECUTION_DATE='2026-06-14T04:43:01.939214+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-14T04:43:01.939214+00:00'
+[2026-06-14T04:43:04.731+0000] {logging_mixin.py:151} INFO - Iniciando la lectura del dataset transaccional...
+[2026-06-14T04:43:05.505+0000] {logging_mixin.py:151} INFO - Aplicando reglas de limpieza tipográfica en memoria...
+[2026-06-14T04:43:07.550+0000] {logging_mixin.py:151} INFO - Cargando información al esquema de transición (Staging)...
+[2026-06-14T04:44:05.651+0000] {logging_mixin.py:151} INFO - El proceso de ingesta ha finalizado con éxito!
+[2026-06-14T04:44:05.669+0000] {python.py:194} INFO - Done. Returned value was: None
+[2026-06-14T04:44:05.673+0000] {taskinstance.py:1398} INFO - Marking task as SUCCESS. dag_id=elt_ecommerce_pipeline, task_id=Extract_and_Load, execution_date=20260614T044301, start_date=20260614T044304, end_date=20260614T044405
+[2026-06-14T04:44:05.740+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2026-06-14T04:44:05.747+0000] {taskinstance.py:2776} INFO - 0 downstream tasks scheduled from follow-on schedule check
